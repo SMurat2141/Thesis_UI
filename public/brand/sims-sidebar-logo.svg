@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-labelledby="title"><title id="title">SIMS — Smart Inventory Management System</title>
+<defs>
+  <linearGradient id="lid-top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28E8F4"/><stop offset="1" stop-color="#00A9F4"/></linearGradient>
+  <linearGradient id="lid-left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00B4F5"/><stop offset="1" stop-color="#0052F4"/></linearGradient>
+  <linearGradient id="lid-right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0759FF"/><stop offset="1" stop-color="#0037CD"/></linearGradient>
+  <linearGradient id="box-left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00A6FF"/><stop offset="1" stop-color="#003BE0"/></linearGradient>
+  <linearGradient id="box-right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102D88"/><stop offset="1" stop-color="#071B59"/></linearGradient>
+  <linearGradient id="bars" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00C9F4"/><stop offset="1" stop-color="#0059F2"/></linearGradient>
+  <linearGradient id="arrow" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#72F8FF"/><stop offset="0.55" stop-color="#C4FAFF"/><stop offset="1" stop-color="#E3FDFF"/></linearGradient>
+</defs>
+<g transform="translate(-10.9 -10.9) scale(0.0685)">
+  <!-- Storage box body -->
+  <path fill="url(#box-left)" d="M265 482 630 608 630 1018 288 870 Q265 856 265 834Z"/>
+  <path fill="url(#box-right)" d="M630 608 972 482 972 933 Q972 955 949 970L630 1018Z"/>
+  <path fill="#071332" d="M265 480 630 614 972 480 972 508 630 648 265 514Z"/>
+  <!-- Box handle -->
+  <path fill="#080D25" d="M356 617 Q356 596 376 602L484 642Q509 651 509 675L509 682Q509 704 487 698L379 659Q356 650 356 631Z"/>
+  <!-- Three faces of the lid -->
+  <path fill="url(#lid-left)" d="M235 397Q235 380 251 373L630 520 630 622 256 485Q235 477 235 454Z"/>
+  <path fill="url(#lid-right)" d="M630 520 989 375Q1001 381 1001 399L1001 457Q1001 477 980 486L630 622Z"/>
+  <path fill="url(#lid-top)" d="M253 370 593 242Q625 230 657 242L980 367Q993 372 997 382L630 530 238 382Q242 375 253 370Z"/>
+  <!-- Demand chart bars -->
+  <g fill="url(#bars)">
+    <path d="M446 1018V972Q446 947 470 947H521Q548 947 548 972V1018Z"/>
+    <path d="M578 1018V923Q578 886 614 886H645Q680 886 680 923V1018Z"/>
+    <path d="M710 1018V869Q710 845 734 845H793Q819 845 819 869V1018Z"/>
+    <path d="M853 1018V792Q853 770 870 753L885 741Q898 732 917 732H930Q961 732 961 763V957Q961 1018 906 1018Z"/>
+  </g>
+  <!-- Ascending forecast arrow -->
+  <path d="M403 943 653 747 748 807 928 646" fill="none" stroke="url(#arrow)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M872 599 976 579Q997 575 993 596L971 690Q967 705 955 697L865 618Q852 607 872 599Z" fill="url(#arrow)"/>
+</g>
+<g fill="#F3F7FF" transform="translate(74.09082 48.71094) scale(0.02246094 -0.02246094)">
+<path transform="translate(0 0)" d="M681 -22C1043 -22 1256 153 1256 424C1256 674 1062 802 811 860L676 893C550 923 438 970 438 1081C438 1181 526 1253 682 1253C835 1253 930 1184 941 1065H1236C1231 1327 1015 1510 685 1510C361 1510 125 1330 125 1061C125 844 276 717 528 656L692 615C854 575 949 528 949 426C949 313 841 236 678 236C513 236 392 311 382 462H85C94 145 323 -22 681 -22Z"/>
+<path transform="translate(1396 0)" d="M440 1490H135V0H440Z"/>
+<path transform="translate(2026 0)" d="M135 0H438V703C438 815 430 1034 427 1215C480 1015 540 806 575 703L826 0H1083L1330 703C1365 809 1428 1026 1478 1227C1475 1039 1467 815 1467 703V0H1774V1490H1304L1066 806C1036 711 990 512 956 351C921 513 875 712 845 806L603 1490H135Z"/>
+<path transform="translate(3989 0)" d="M681 -22C1043 -22 1256 153 1256 424C1256 674 1062 802 811 860L676 893C550 923 438 970 438 1081C438 1181 526 1253 682 1253C835 1253 930 1184 941 1065H1236C1231 1327 1015 1510 685 1510C361 1510 125 1330 125 1061C125 844 276 717 528 656L692 615C854 575 949 528 949 426C949 313 841 236 678 236C513 236 392 311 382 462H85C94 145 323 -22 681 -22Z"/>
+</g>
+</svg>

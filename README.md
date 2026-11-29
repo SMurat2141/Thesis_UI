@@ -2,7 +2,6 @@
 
 React 19 + TypeScript + Vite. Open this folder in IntelliJ IDEA with JavaScript/TypeScript support (or WebStorm). The C# API lives in the neighbouring `SIMS_API` folder and can be opened in Rider.
 
-No dependencies were downloaded while writing this source. The manifests declare what will be restored later. The Node version available during authoring was 24.15.0.
 
 ## Local setup
 
